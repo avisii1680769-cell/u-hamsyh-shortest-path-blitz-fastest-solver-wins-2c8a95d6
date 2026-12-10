@@ -1,0 +1,45 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "public_examples": {
+    "ex1-brief": {
+      "passed": true,
+      "seconds": 0.040833,
+      "output_lines": 2
+    },
+    "ex2-edges": {
+      "passed": true,
+      "seconds": 0.028488,
+      "output_lines": 43
+    },
+    "ex3-single": {
+      "passed": true,
+      "seconds": 0.030293,
+      "output_lines": 1
+    },
+    "p1-practice": {
+      "passed": true,
+      "seconds": 0.141533,
+      "output_lines": 10000
+    }
+  },
+  "differential": {
+    "deterministic_cases": 5,
+    "random_cases": 400,
+    "cases": 405,
+    "passed": 405,
+    "pass_rate": "100%"
+  },
+  "speed_stress": {
+    "cases": 7,
+    "answers_checked": 106055,
+    "timings_seconds": {
+      "random_sparse": 0.109326,
+      "long_chain": 0.147396,
+      "wide_fanout": 0.116197,
+      "repeated_pairs": 0.128931,
+      "many_ties": 0.175376,
+      "road_grid": 0.164193,
+      "many_sources": 0.081339
+    }
+  }
+}
